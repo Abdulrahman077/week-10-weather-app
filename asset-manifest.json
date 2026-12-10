@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/week-10-weather-app/static/css/main.7a1e86ea.css",
+    "main.js": "/week-10-weather-app/static/js/main.ed9a4e74.js",
+    "static/js/453.6d7fd212.chunk.js": "/week-10-weather-app/static/js/453.6d7fd212.chunk.js",
+    "index.html": "/week-10-weather-app/index.html",
+    "main.7a1e86ea.css.map": "/week-10-weather-app/static/css/main.7a1e86ea.css.map",
+    "main.ed9a4e74.js.map": "/week-10-weather-app/static/js/main.ed9a4e74.js.map",
+    "453.6d7fd212.chunk.js.map": "/week-10-weather-app/static/js/453.6d7fd212.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7a1e86ea.css",
+    "static/js/main.ed9a4e74.js"
+  ]
+}
